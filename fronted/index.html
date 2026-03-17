@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DevOps App</title>
+</head>
+<body>
+  <h1> DevOps Project</h1>
+  <button onclick="getData()">Get Data</button>
+
+  <p id="output"></p>
+
+  <script>
+    async function getData() {
+      const res = await fetch('http://<192.168.49.2>:30007/api/data');
+      const data = await res.json();
+      document.getElementById('output').innerText = data.message;
+    }
+  </script>
+</body>
+</html>
