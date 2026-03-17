@@ -1,0 +1,26 @@
+User → Ingress → Frontend → Backend → Database
+                  ↓
+            Prometheus → Grafana
+
+
+🔧 Backend:
+
+👉 Node.js (Express API)
+
+🎨 Frontend:
+
+👉 Simple HTML + JS (served via Nginx)
+(React later if you want upgrade)
+
+🗄️ Database:
+
+👉 MongoDB (easy + popular)
+
+
+devops-project/
+ ├── frontend/
+ ├── backend/
+ ├── k8s/
+ ├── jenkins/
+ ├── monitoring/
+ └── README.md
